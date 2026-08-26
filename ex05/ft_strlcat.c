@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <stdio.h>
-// #include <bsd/string.h>
+/*#include <stdio.h>
+#include <bsd/string.h>*/
 unsigned int	ft_strlcat(char *dest, char *src, unsigned int size)
 {
 	unsigned int	i;
@@ -36,16 +36,16 @@ unsigned int	ft_strlcat(char *dest, char *src, unsigned int size)
 	return (i + p);
 }
 
-// int	main(void)
-// {
-// 	char	dest[100] = "adios";
-// 	char	src[] = " pipiolo";
-// 	char	dest1[100] = "adios";
-// 	char	src1[] = " pipiolo";
-// 	unsigned int	n;
-//
-// 	n = 3;
-// 	printf("resultado original: %lu\n", strlcat(dest, src, n));
-// 	printf("resultado mia: %u\n", ft_strlcat(dest1, src1, n));
-// 	return (0);
-// }
+/*int	main(void)
+{
+	char	dest[100] = "ºadios";
+	char	src[] = " pipiolo";
+	char	dest1[100] = "adios";
+	char	src1[] = " pipiolo";
+	unsigned int	n;
+
+	n = 3;
+	printf("resultado original: %lu\n", strlcat(dest, src, n));
+	printf("resultado mia: %u\n", ft_strlcat(dest1, src1, n));
+	return (0);
+}*/

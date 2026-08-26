@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <stdio.h>
-// #include <bsd/string.h>
+/*#include <stdio.h>
+#include <bsd/string.h>*/
 char	*ft_strstr(char *str, char *to_find)
 {
 	int	i;
@@ -35,12 +35,12 @@ char	*ft_strstr(char *str, char *to_find)
 	return (0);
 }
 
-// int	main(void)
-// {
-// 	char	str[] = "hola quietal";
-// 	char	to_find[] = "quie";
-//
-// 	printf("resultado original: %s\n", strstr(str, to_find));
-// 	printf("resultado mia: %s\n", ft_strstr(str, to_find));
-// 	return (0);
-// }
+/*int	main(void)
+{
+	char	str[] = "llhola";
+	char	to_find[] = "hol";
+
+	printf("resultado original: %s\n", strstr(str, to_find));
+	printf("resultado mia: %s\n", ft_strstr(str, to_find));
+	return (0);
+}*/

@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <stdio.h>
-// #include <bsd/string.h>
+/*#include <stdio.h>
+#include <bsd/string.h>*/
 char	*ft_strcat(char *dest, char *src)
 {
 	int	i;

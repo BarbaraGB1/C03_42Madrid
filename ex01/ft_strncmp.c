@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <stdio.h>
-// #include <string.h>
+/*#include <stdio.h>
+#include <string.h>*/
 int	ft_strncmp(char *s1, char *s2, unsigned int n)
 {
 	unsigned int	i;
@@ -19,23 +19,21 @@ int	ft_strncmp(char *s1, char *s2, unsigned int n)
 	i = 0;
 	if (n == 0)
 		return (0);
-	while ((s1[i] && s2[i]) && i < n)
-	{
-		if (s1[i] != s2[i])
-			return (s1[i] - s2[i]);
+	while ((s1[i] && s2[i]) && (i < n) && (s1[i] == s2[i]))
 		i++;
-	}
+	if (i == n)
+		return (0);
 	return (s1[i] - s2[i]);
 }
 
-// int	main(void)
-// {
-// 	char s1[] = "ass";
-// 	char s2[] = "ass";
-// 	unsigned int	n;
-// 	
-// 	n = 2;
-// 	printf("resultado función original: %i\n", strncmp(s1, s2, n));
-// 	printf("resultado función mia: %i\n", ft_strncmp(s1, s2, n));
-// 	return (0);
-//  }
+/*int	main(void)
+{
+	char s1[] = "aas";
+	char s2[] = "afs";
+	unsigned int	n;
+	
+	n = 0;
+	printf("resultado función original: %i\n", strncmp(s1, s2, n));
+	printf("resultado función mia: %i\n", ft_strncmp(s1, s2, n));
+	return (0);
+ }*/
